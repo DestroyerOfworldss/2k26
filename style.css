@@ -1,0 +1,93 @@
+/* --- ESTILOS GERAIS --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121214;
+    color: #e1e1e6;
+    padding: 20px;
+}
+
+header {
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+    text-align: center;
+    border-bottom: 2px solid #29292e;
+    padding-bottom: 20px;
+}
+
+header h1 {
+    color: #00b37e;
+    margin-bottom: 10px;
+}
+
+/* --- CONTAINER DOS PAÍSES --- */
+.album-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* --- CARD DE CADA PAÍS --- */
+.pais-card {
+    background-color: #202024;
+    border-radius: 8px;
+    padding: 15px;
+    border: 1px solid #29292e;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.pais-card h2 {
+    font-size: 1.2rem;
+    color: #ffb800;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #323238;
+    padding-bottom: 5px;
+    text-transform: capitalize;
+}
+
+/* --- GRID DAS FIGURINHAS (1 a 20) --- */
+.figurinhas-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+}
+
+/* Quadradinho padrão (Não tem a figurinha) */
+.sticker {
+    aspect-ratio: 1;
+    background-color: #29292e;
+    color: #7c7c8a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    border: 1px solid #323238;
+    user-select: none;
+}
+
+/* Quadradinho quando você JÁ TEM a figurinha */
+.sticker.colada {
+    background-color: #00b37e;
+    color: #ffffff;
+    border-color: #00e699;
+    box-shadow: 0 0 8px rgba(0, 179, 126, 0.4);
+}
+
+/* Caso especial para a seção Coca-Cola */
+.coca-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+.sticker.coca-name {
+    aspect-ratio: auto;
+    padding: 8px 5px;
+    font-size: 0.8rem;
+}
